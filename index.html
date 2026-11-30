@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <nav class="navbar">
+        <h2>☀ Weather Now</h2>
+
+        <select id="unitSelect">
+            <option value="celsius">°C Celsius</option>
+            <option value="fahrenheit">°F Fahrenheit</option>
+        </select>
+    </nav>
+
+    <h1 class="main-heading">How’s the sky looking today?</h1>
+
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="⌕  Search for a place...">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <p id="error"></p>
+
+    <div class="weather-layout">
+
+        <main class="left-section">
+
+            <div class="main-weather">
+                <div>
+                    <h2 id="cityName">Sangli, India</h2>
+                    <p id="todayDate">Today's Weather</p>
+                </div>
+
+                <div class="main-temp">
+                    <span id="mainIcon">☀️</span>
+                    <h1 id="temperature">28°</h1>
+                </div>
+            </div>
+
+            <div class="weather-info">
+
+                <div class="info-card">
+                    <p>Feels Like</p>
+                    <h2 id="feelsLike">27°</h2>
+                </div>
+
+                <div class="info-card">
+                    <p>Humidity</p>
+                    <h2 id="humidity">65%</h2>
+                </div>
+
+                <div class="info-card">
+                    <p>Wind</p>
+                    <h2 id="wind">12 km/h</h2>
+                </div>
+
+                <div class="info-card">
+                    <p>Precipitation</p>
+                    <h2 id="precipitation">0 mm</h2>
+                </div>
+
+            </div>
+
+            <h3 class="section-heading">Daily forecast</h3>
+
+            <div class="daily-forecast" id="dailyForecast"></div>
+
+        </main>
+
+        <aside class="hourly-section">
+
+            <div class="hourly-heading">
+                <h3>Hourly forecast</h3>
+                <span>Today</span>
+            </div>
+
+            <div id="hourlyForecast"></div>
+
+        </aside>
+
+    </div>
+
+    <footer>Made with ❤️ | Weather Now</footer>
+
+</div>
+
+<script src="javascript.js"></script>
+</body>
+</html>
